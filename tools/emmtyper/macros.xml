@@ -2,6 +2,7 @@
     <xml name="requirements">
         <requirements>
             <requirement type="package" version="@VERSION@">emmtyper</requirement>
+            <requirement type="package">sed</requirement>
             <yield/>
         </requirements>
     </xml>
