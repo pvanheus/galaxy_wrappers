@@ -10,8 +10,8 @@
     <expand macro="requirements"/>
     <expand macro="version_command"/>
     <command detect_errors="exit_code"><![CDATA[
-        ln -s '$input1' '$input1.element_identifier' &&
-        emmtyper '$input1.element_identifier' |sed 's/.tmp//'> '$output1'
+        ln -s '$input1' '$input1.element_identifier'.fasta &&
+        emmtyper '$input1.element_identifier'.fasta |sed 's/.tmp//'> '$output1'
     ]]></command>
     <inputs>
         <param name="input1" type="data" format="fasta" />
